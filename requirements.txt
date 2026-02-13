@@ -1,0 +1,23 @@
+# PhishGuard AI - Python Dependencies
+
+# Core ML/Data Science
+pandas>=1.3.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# URL Processing
+tldextract>=3.1.0
+
+# Web Framework
+flask>=2.0.0
+
+# Model Persistence
+joblib>=1.1.0
+
+# Optional but recommended
+matplotlib>=3.4.0  # For visualization
+seaborn>=0.11.0    # For better plots
+
+# Development (optional)
+ipython>=7.28.0
+jupyter>=1.0.0
